@@ -24,3 +24,6 @@ build/
 # Local scratch files
 *.tmp
 *.bak
+
+# local scripts
+serve.py
